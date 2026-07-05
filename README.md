@@ -1,4 +1,5 @@
 # AI-Human-MQL4-Code-Generation-Validation
+MAIN PY  https://github.com/Hukam512/AI-Human-MQL4-Code-Generation-Validation/blob/bf871139f187ff7c7c8309e4a860c777cb67dde9/wz_protocol.py
 
 ══════════════════════════════════════════════════════════════════
   WZLanguage Protocol v2.1 — COMPLETE RELEASE DOCUMENT
